@@ -1,6 +1,6 @@
 # macOS 27 Vision OCR bug: mixed Chinese + English text
 
-On macOS 27 (still present in 27.3 build 26C60), `VNRecognizeTextRequest` fails on lines that mix Chinese and Latin text:
+On macOS 27 (still present in 27.4 build 26D5036g), `VNRecognizeTextRequest` fails on lines that mix Chinese and Latin text:
 
 - With `automaticallyDetectsLanguage = true`, the Chinese part comes back as garbage (`你好，世界` → `1527, ШF`) or is dropped.
 - With `recognitionLanguages = ["en-US", "zh-Hans"]`, only the first language seems to be used. Chinese is garbled, and even `macOS 系统更新` returns nothing.
@@ -18,7 +18,7 @@ The program prints the environment (macOS build, chip, TextRecognition.framework
 
 ## Results on this machine
 
-Tested on 27.2 Beta 1 (26B5086k, TextRecognition source 446013101000000), 27.2 Beta 3 (26B5101f, source 446015000000000), 27.2 build 26B5112a, 27.2 build 26B118 and 27.2 build 26B123 (all source 446015000000000, unchanged from Beta 3), and 27.3 build 26C60 (source 447002001000000). The results below are from 26C60.
+Tested on 27.2 Beta 1 (26B5086k, TextRecognition source 446013101000000), 27.2 Beta 3 (26B5101f, source 446015000000000), 27.2 build 26B5112a, 27.2 build 26B118 and 27.2 build 26B123 (all source 446015000000000, unchanged from Beta 3), 27.3 build 26C60 and 27.4 build 26D5036g (both source 447002001000000). The results below are from 26D5036g and are identical to 26C60: 27.4 does not update the TextRecognition model.
 
 27.3 ships an updated TextRecognition model, but the bug is not fixed. Compared with 27.2:
 
@@ -30,7 +30,7 @@ Tested on 27.2 Beta 1 (26B5086k, TextRecognition source 446013101000000), 27.2 B
 
 ### Environment
 
-- macOS: Version 27.3 (Build 26C60)
+- macOS: Version 27.4 (Build 26D5036g)
 - Chip: Apple M1 Pro
 - Model: MacBookPro18,3
 - TextRecognition.framework: 157 (source 447002001000000)
