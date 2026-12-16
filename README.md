@@ -46,14 +46,14 @@ Tested on 27.2 Beta 1 (26B5086k, TextRecognition source 446013101000000), 27.2 B
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ❌ | `auto-detect` | 0.32s | `Hello World 1527, ШF` |
-| ❌ | `default (no languages set)` | 0.11s | `Hello World 1527, ШF` |
-| ❌ | `[en-US, zh-Hans]` | 0.10s | `Hello World 1527, ШF` |
-| ✅ | `[zh-Hans, en-US]` | 0.25s | `Hello World 你好，世界` |
-| ✅ | `[zh-Hans]` | 0.16s | `Hello World 你好，世界` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.18s | `Hello World 你好，世界` |
-| ❌ | `auto-detect, CPU only` | 0.11s | `Hello World 1527, ШF` |
-| ❌ | `auto-detect, GPU only` | 0.13s | `Hello World 1527, ШF` |
+| ❌ | `auto-detect` | 0.25s | `Hello World 1527, ШF` |
+| ❌ | `default (no languages set)` | 0.07s | `Hello World 1527, ШF` |
+| ❌ | `[en-US, zh-Hans]` | 0.07s | `Hello World 1527, ШF` |
+| ✅ | `[zh-Hans, en-US]` | 0.18s | `Hello World 你好，世界` |
+| ✅ | `[zh-Hans]` | 0.14s | `Hello World 你好，世界` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.14s | `Hello World 你好，世界` |
+| ❌ | `auto-detect, CPU only` | 0.09s | `Hello World 1527, ШF` |
+| ❌ | `auto-detect, GPU only` | 0.09s | `Hello World 1527, ШF` |
 | ❌ | `auto-detect, Neural Engine only` | 0.09s | `Hello World 1527, ШF` |
 | ❌ | `[en-US, zh-Hans], fast` | 0.03s | `Hello World IiJil},` |
 
@@ -61,195 +61,195 @@ Tested on 27.2 Beta 1 (26B5086k, TextRecognition source 446013101000000), 27.2 B
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ❌ | `auto-detect` | 0.12s | `Hello World 1747, HF` |
-| ❌ | `default (no languages set)` | 0.12s | `Hello World 1747, HF` |
-| ❌ | `[en-US, zh-Hans]` | 0.13s | `Hello World 1747, HF` |
-| ✅ | `[zh-Hans, en-US]` | 0.22s | `Hello World 你好，世界` |
-| ✅ | `[zh-Hans]` | 0.14s | `Hello World 你好，世界` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.13s | `Hello World 你好，世界` |
-| ❌ | `auto-detect, CPU only` | 0.14s | `Hello World 1747, HF` |
-| ❌ | `auto-detect, GPU only` | 0.17s | `Hello World 1747, HF` |
-| ❌ | `auto-detect, Neural Engine only` | 0.13s | `Hello World 1747, HF` |
-| ❌ | `[en-US, zh-Hans], fast` | 0.03s | `Hello World IiJil},` |
+| ❌ | `auto-detect` | 0.08s | `Hello World 1747, HF` |
+| ❌ | `default (no languages set)` | 0.08s | `Hello World 1747, HF` |
+| ❌ | `[en-US, zh-Hans]` | 0.09s | `Hello World 1747, HF` |
+| ✅ | `[zh-Hans, en-US]` | 0.15s | `Hello World 你好，世界` |
+| ✅ | `[zh-Hans]` | 0.13s | `Hello World 你好，世界` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.12s | `Hello World 你好，世界` |
+| ❌ | `auto-detect, CPU only` | 0.09s | `Hello World 1747, HF` |
+| ❌ | `auto-detect, GPU only` | 0.09s | `Hello World 1747, HF` |
+| ❌ | `auto-detect, Neural Engine only` | 0.09s | `Hello World 1747, HF` |
+| ❌ | `[en-US, zh-Hans], fast` | 0.01s | `Hello World IiJil},` |
 
 #### The quick brown fox 敏捷的棕色狐狸 (28pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ❌ | `auto-detect` | 0.15s | `The quick brown fox TE` |
-| ❌ | `default (no languages set)` | 0.21s | `The quick brown fox TE` |
-| ❌ | `[en-US, zh-Hans]` | 0.16s | `The quick brown fox TE` |
-| ✅ | `[zh-Hans, en-US]` | 0.30s | `The quick brown fox 敏捷的棕色狐狸` |
-| ✅ | `[zh-Hans]` | 0.16s | `The quick brown fox 敏捷的棕色狐狸` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.16s | `The quick brown fox 敏捷的棕色狐狸` |
-| ❌ | `auto-detect, CPU only` | 0.14s | `The quick brown fox TE` |
-| ❌ | `auto-detect, GPU only` | 0.15s | `The quick brown fox TE` |
-| ❌ | `auto-detect, Neural Engine only` | 0.18s | `The quick brown fox TE` |
+| ❌ | `auto-detect` | 0.09s | `The quick brown fox TE` |
+| ❌ | `default (no languages set)` | 0.09s | `The quick brown fox TE` |
+| ❌ | `[en-US, zh-Hans]` | 0.08s | `The quick brown fox TE` |
+| ✅ | `[zh-Hans, en-US]` | 0.16s | `The quick brown fox 敏捷的棕色狐狸` |
+| ✅ | `[zh-Hans]` | 0.12s | `The quick brown fox 敏捷的棕色狐狸` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.11s | `The quick brown fox 敏捷的棕色狐狸` |
+| ❌ | `auto-detect, CPU only` | 0.08s | `The quick brown fox TE` |
+| ❌ | `auto-detect, GPU only` | 0.09s | `The quick brown fox TE` |
+| ❌ | `auto-detect, Neural Engine only` | 0.09s | `The quick brown fox TE` |
 | ❌ | `[en-US, zh-Hans], fast` | 0.02s | `The quick brown fox *lllt*,ÈaJLt` |
 
 #### The quick brown fox 敏捷的棕色狐狸 (48pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ❌ | `auto-detect` | 0.14s | `The quick brown fox ÆSE` |
-| ❌ | `default (no languages set)` | 0.14s | `The quick brown fox ÆSE` |
-| ❌ | `[en-US, zh-Hans]` | 0.16s | `The quick brown fox ÆSE` |
-| ✅ | `[zh-Hans, en-US]` | 0.23s | `The quick brown fox 敏捷的棕色狐狸` |
-| ✅ | `[zh-Hans]` | 0.16s | `The quick brown fox 敏捷的棕色狐狸` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.16s | `The quick brown fox 敏捷的棕色狐狸` |
-| ❌ | `auto-detect, CPU only` | 0.14s | `The quick brown fox ÆSE` |
-| ❌ | `auto-detect, GPU only` | 0.14s | `The quick brown fox ÆSE` |
-| ❌ | `auto-detect, Neural Engine only` | 0.13s | `The quick brown fox ÆSE` |
-| ❌ | `[en-US, zh-Hans], fast` | 0.02s | `The quick brown fox *l%Att,",ÈILtI` |
+| ❌ | `auto-detect` | 0.09s | `The quick brown fox ÆSE` |
+| ❌ | `default (no languages set)` | 0.08s | `The quick brown fox ÆSE` |
+| ❌ | `[en-US, zh-Hans]` | 0.11s | `The quick brown fox ÆSE` |
+| ✅ | `[zh-Hans, en-US]` | 0.18s | `The quick brown fox 敏捷的棕色狐狸` |
+| ✅ | `[zh-Hans]` | 0.12s | `The quick brown fox 敏捷的棕色狐狸` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.12s | `The quick brown fox 敏捷的棕色狐狸` |
+| ❌ | `auto-detect, CPU only` | 0.08s | `The quick brown fox ÆSE` |
+| ❌ | `auto-detect, GPU only` | 0.08s | `The quick brown fox ÆSE` |
+| ❌ | `auto-detect, Neural Engine only` | 0.09s | `The quick brown fox ÆSE` |
+| ❌ | `[en-US, zh-Hans], fast` | 0.01s | `The quick brown fox *l%Att,",ÈILtI` |
 
 #### iPhone 17 发布会 (28pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ✅ | `auto-detect` | 0.20s | `iPhone 17 发布会` |
-| ❌ | `default (no languages set)` | 0.09s | `¡Phone 17` |
-| ❌ | `[en-US, zh-Hans]` | 0.09s | `¡Phone 17` |
-| ✅ | `[zh-Hans, en-US]` | 0.11s | `iPhone 17 发布会` |
-| ✅ | `[zh-Hans]` | 0.12s | `iPhone 17 发布会` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.11s | `iPhone 17 发布会` |
-| ✅ | `auto-detect, CPU only` | 0.10s | `iPhone 17 发布会` |
-| ✅ | `auto-detect, GPU only` | 0.15s | `iPhone 17 发布会` |
-| ✅ | `auto-detect, Neural Engine only` | 0.12s | `iPhone 17 发布会` |
+| ✅ | `auto-detect` | 0.12s | `iPhone 17 发布会` |
+| ❌ | `default (no languages set)` | 0.05s | `¡Phone 17` |
+| ❌ | `[en-US, zh-Hans]` | 0.05s | `¡Phone 17` |
+| ✅ | `[zh-Hans, en-US]` | 0.06s | `iPhone 17 发布会` |
+| ✅ | `[zh-Hans]` | 0.07s | `iPhone 17 发布会` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.07s | `iPhone 17 发布会` |
+| ✅ | `auto-detect, CPU only` | 0.06s | `iPhone 17 发布会` |
+| ✅ | `auto-detect, GPU only` | 0.11s | `iPhone 17 发布会` |
+| ✅ | `auto-detect, Neural Engine only` | 0.11s | `iPhone 17 发布会` |
 | ❌ | `[en-US, zh-Hans], fast` | 0.01s | `iPhone 17` |
 
 #### iPhone 17 发布会 (48pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ❌ | `auto-detect` | 0.09s | `¡Phone 17 1₴` |
-| ❌ | `default (no languages set)` | 0.08s | `¡Phone 17 1₴` |
-| ❌ | `[en-US, zh-Hans]` | 0.10s | `¡Phone 17 1₴` |
-| ✅ | `[zh-Hans, en-US]` | 0.11s | `iPhone 17 发布会` |
-| ✅ | `[zh-Hans]` | 0.12s | `iPhone 17 发布会` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.12s | `iPhone 17 发布会` |
-| ❌ | `auto-detect, CPU only` | 0.11s | `¡Phone 17 1₴` |
-| ❌ | `auto-detect, GPU only` | 0.11s | `¡Phone 17 1₴` |
-| ❌ | `auto-detect, Neural Engine only` | 0.11s | `¡Phone 17 1₴` |
+| ❌ | `auto-detect` | 0.07s | `¡Phone 17 1₴` |
+| ❌ | `default (no languages set)` | 0.06s | `¡Phone 17 1₴` |
+| ❌ | `[en-US, zh-Hans]` | 0.07s | `¡Phone 17 1₴` |
+| ✅ | `[zh-Hans, en-US]` | 0.10s | `iPhone 17 发布会` |
+| ✅ | `[zh-Hans]` | 0.10s | `iPhone 17 发布会` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.09s | `iPhone 17 发布会` |
+| ❌ | `auto-detect, CPU only` | 0.07s | `¡Phone 17 1₴` |
+| ❌ | `auto-detect, GPU only` | 0.08s | `¡Phone 17 1₴` |
+| ❌ | `auto-detect, Neural Engine only` | 0.09s | `¡Phone 17 1₴` |
 | ❌ | `[en-US, zh-Hans], fast` | 0.01s | `iPhone 17` |
 
 #### macOS 系统更新 (28pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ✅ | `auto-detect` | 0.10s | `macOS 系统更新` |
-| ❌ | `default (no languages set)` | 0.09s | `macOS AREN` |
-| ❌ | `[en-US, zh-Hans]` | 0.08s | `macOS AREN` |
-| ✅ | `[zh-Hans, en-US]` | 0.13s | `macOS 系统更新` |
+| ✅ | `auto-detect` | 0.08s | `macOS 系统更新` |
+| ❌ | `default (no languages set)` | 0.08s | `macOS AREN` |
+| ❌ | `[en-US, zh-Hans]` | 0.07s | `macOS AREN` |
+| ✅ | `[zh-Hans, en-US]` | 0.11s | `macOS 系统更新` |
 | ✅ | `[zh-Hans]` | 0.11s | `macOS 系统更新` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.11s | `macOS 系统更新` |
-| ✅ | `auto-detect, CPU only` | 0.10s | `macOS 系统更新` |
-| ✅ | `auto-detect, GPU only` | 0.10s | `macOS 系统更新` |
-| ✅ | `auto-detect, Neural Engine only` | 0.11s | `macOS 系统更新` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.09s | `macOS 系统更新` |
+| ✅ | `auto-detect, CPU only` | 0.07s | `macOS 系统更新` |
+| ✅ | `auto-detect, GPU only` | 0.07s | `macOS 系统更新` |
+| ✅ | `auto-detect, Neural Engine only` | 0.07s | `macOS 系统更新` |
 | ❌ | `[en-US, zh-Hans], fast` | 0.01s | `macos ¥1*4` |
 
 #### macOS 系统更新 (48pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ❌ | `auto-detect` | 0.12s | `macoS 系统更新` |
-| ❌ | `default (no languages set)` | 0.11s | `(empty)` |
-| ❌ | `[en-US, zh-Hans]` | 0.09s | `(empty)` |
-| ❌ | `[zh-Hans, en-US]` | 0.11s | `macoS 系统更新` |
-| ❌ | `[zh-Hans]` | 0.11s | `macoS 系统更新` |
-| ❌ | `auto-detect + [zh-Hans, en-US]` | 0.11s | `macoS 系统更新` |
-| ❌ | `auto-detect, CPU only` | 0.13s | `macoS 系统更新` |
-| ❌ | `auto-detect, GPU only` | 0.11s | `macoS 系统更新` |
-| ❌ | `auto-detect, Neural Engine only` | 0.12s | `macoS 系统更新` |
-| ❌ | `[en-US, zh-Hans], fast` | 0.02s | `macos .*.**,￿*` |
+| ❌ | `auto-detect` | 0.08s | `macoS 系统更新` |
+| ❌ | `default (no languages set)` | 0.07s | `(empty)` |
+| ❌ | `[en-US, zh-Hans]` | 0.06s | `(empty)` |
+| ❌ | `[zh-Hans, en-US]` | 0.07s | `macoS 系统更新` |
+| ❌ | `[zh-Hans]` | 0.08s | `macoS 系统更新` |
+| ❌ | `auto-detect + [zh-Hans, en-US]` | 0.09s | `macoS 系统更新` |
+| ❌ | `auto-detect, CPU only` | 0.08s | `macoS 系统更新` |
+| ❌ | `auto-detect, GPU only` | 0.08s | `macoS 系统更新` |
+| ❌ | `auto-detect, Neural Engine only` | 0.08s | `macoS 系统更新` |
+| ❌ | `[en-US, zh-Hans], fast` | 0.01s | `macos .*.**,￿*` |
 
 #### 你好 Hello World (28pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ❌ | `auto-detect` | 0.07s | `1527 Hello World` |
-| ❌ | `default (no languages set)` | 0.05s | `1527 Hello World` |
-| ❌ | `[en-US, zh-Hans]` | 0.05s | `1527 Hello World` |
-| ✅ | `[zh-Hans, en-US]` | 0.07s | `你好 Hello World` |
-| ✅ | `[zh-Hans]` | 0.07s | `你好 Hello World` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.06s | `你好 Hello World` |
+| ❌ | `auto-detect` | 0.06s | `1527 Hello World` |
+| ❌ | `default (no languages set)` | 0.06s | `1527 Hello World` |
+| ❌ | `[en-US, zh-Hans]` | 0.04s | `1527 Hello World` |
+| ✅ | `[zh-Hans, en-US]` | 0.05s | `你好 Hello World` |
+| ✅ | `[zh-Hans]` | 0.05s | `你好 Hello World` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.05s | `你好 Hello World` |
 | ❌ | `auto-detect, CPU only` | 0.04s | `1527 Hello World` |
-| ❌ | `auto-detect, GPU only` | 0.04s | `1527 Hello World` |
-| ❌ | `auto-detect, Neural Engine only` | 0.05s | `1527 Hello World` |
-| ❌ | `[en-US, zh-Hans], fast` | 0.02s | `IiJ,11 Hello World` |
+| ❌ | `auto-detect, GPU only` | 0.03s | `1527 Hello World` |
+| ❌ | `auto-detect, Neural Engine only` | 0.03s | `1527 Hello World` |
+| ❌ | `[en-US, zh-Hans], fast` | 0.01s | `IiJ,11 Hello World` |
 
 #### 你好 Hello World (48pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ❌ | `auto-detect` | 0.10s | `15$7 Hello World` |
-| ❌ | `default (no languages set)` | 0.10s | `15$7 Hello World` |
-| ❌ | `[en-US, zh-Hans]` | 0.10s | `15$7 Hello World` |
-| ✅ | `[zh-Hans, en-US]` | 0.16s | `你好 Hello World` |
-| ✅ | `[zh-Hans]` | 0.13s | `你好 Hello World` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.12s | `你好 Hello World` |
-| ❌ | `auto-detect, CPU only` | 0.10s | `15$7 Hello World` |
-| ❌ | `auto-detect, GPU only` | 0.10s | `15$7 Hello World` |
-| ❌ | `auto-detect, Neural Engine only` | 0.14s | `15$7 Hello World` |
-| ❌ | `[en-US, zh-Hans], fast` | 0.02s | `IiJ,11 Hello World` |
+| ❌ | `auto-detect` | 0.07s | `15$7 Hello World` |
+| ❌ | `default (no languages set)` | 0.06s | `15$7 Hello World` |
+| ❌ | `[en-US, zh-Hans]` | 0.06s | `15$7 Hello World` |
+| ✅ | `[zh-Hans, en-US]` | 0.08s | `你好 Hello World` |
+| ✅ | `[zh-Hans]` | 0.07s | `你好 Hello World` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.07s | `你好 Hello World` |
+| ❌ | `auto-detect, CPU only` | 0.06s | `15$7 Hello World` |
+| ❌ | `auto-detect, GPU only` | 0.06s | `15$7 Hello World` |
+| ❌ | `auto-detect, Neural Engine only` | 0.06s | `15$7 Hello World` |
+| ❌ | `[en-US, zh-Hans], fast` | 0.01s | `IiJ,11 Hello World` |
 
 #### Open Settings 打开设置 (28pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ❌ | `auto-detect` | 0.11s | `Open Settings FiE` |
-| ❌ | `default (no languages set)` | 0.14s | `Open Settings FiE` |
-| ❌ | `[en-US, zh-Hans]` | 0.16s | `Open Settings FiE` |
-| ✅ | `[zh-Hans, en-US]` | 0.18s | `Open Settings 打开设置` |
-| ✅ | `[zh-Hans]` | 0.14s | `Open Settings 打开设置` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.15s | `Open Settings 打开设置` |
-| ❌ | `auto-detect, CPU only` | 0.12s | `Open Settings FiE` |
-| ❌ | `auto-detect, GPU only` | 0.16s | `Open Settings FiE` |
-| ❌ | `auto-detect, Neural Engine only` | 0.15s | `Open Settings FiE` |
+| ❌ | `auto-detect` | 0.06s | `Open Settings FiE` |
+| ❌ | `default (no languages set)` | 0.05s | `Open Settings FiE` |
+| ❌ | `[en-US, zh-Hans]` | 0.06s | `Open Settings FiE` |
+| ✅ | `[zh-Hans, en-US]` | 0.08s | `Open Settings 打开设置` |
+| ✅ | `[zh-Hans]` | 0.07s | `Open Settings 打开设置` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.08s | `Open Settings 打开设置` |
+| ❌ | `auto-detect, CPU only` | 0.06s | `Open Settings FiE` |
+| ❌ | `auto-detect, GPU only` | 0.06s | `Open Settings FiE` |
+| ❌ | `auto-detect, Neural Engine only` | 0.06s | `Open Settings FiE` |
 | ❌ | `[en-US, zh-Hans], fast` | 0.01s | `Open Settings *JFFi` |
 
 #### Open Settings 打开设置 (48pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ❌ | `auto-detect` | 0.12s | `Open Settings $JHiE` |
-| ❌ | `default (no languages set)` | 0.11s | `Open Settings $JHiE` |
-| ❌ | `[en-US, zh-Hans]` | 0.16s | `Open Settings $JHiE` |
-| ✅ | `[zh-Hans, en-US]` | 0.24s | `Open Settings 打开设置` |
-| ✅ | `[zh-Hans]` | 0.14s | `Open Settings 打开设置` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.14s | `Open Settings 打开设置` |
-| ❌ | `auto-detect, CPU only` | 0.14s | `Open Settings $JHiE` |
-| ❌ | `auto-detect, GPU only` | 0.14s | `Open Settings $JHiE` |
-| ❌ | `auto-detect, Neural Engine only` | 0.15s | `Open Settings $JHiE` |
+| ❌ | `auto-detect` | 0.08s | `Open Settings $JHiE` |
+| ❌ | `default (no languages set)` | 0.12s | `Open Settings $JHiE` |
+| ❌ | `[en-US, zh-Hans]` | 0.09s | `Open Settings $JHiE` |
+| ✅ | `[zh-Hans, en-US]` | 0.17s | `Open Settings 打开设置` |
+| ✅ | `[zh-Hans]` | 0.11s | `Open Settings 打开设置` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.12s | `Open Settings 打开设置` |
+| ❌ | `auto-detect, CPU only` | 0.10s | `Open Settings $JHiE` |
+| ❌ | `auto-detect, GPU only` | 0.09s | `Open Settings $JHiE` |
+| ❌ | `auto-detect, Neural Engine only` | 0.09s | `Open Settings $JHiE` |
 | ❌ | `[en-US, zh-Hans], fast` | 0.01s | `Open Settings *JfFi` |
 
 #### 今天天气很好，我们一起去公园散步吧。 (28pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ✅ | `auto-detect` | 0.20s | `今天天气很好，我们一起去公园散步吧。` |
-| ❌ | `default (no languages set)` | 0.13s | `(empty)` |
-| ❌ | `[en-US, zh-Hans]` | 0.11s | `(empty)` |
-| ✅ | `[zh-Hans, en-US]` | 0.15s | `今天天气很好，我们一起去公园散步吧。` |
-| ✅ | `[zh-Hans]` | 0.13s | `今天天气很好，我们一起去公园散步吧。` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.14s | `今天天气很好，我们一起去公园散步吧。` |
-| ✅ | `auto-detect, CPU only` | 0.20s | `今天天气很好，我们一起去公园散步吧。` |
-| ✅ | `auto-detect, GPU only` | 0.16s | `今天天气很好，我们一起去公园散步吧。` |
-| ✅ | `auto-detect, Neural Engine only` | 0.17s | `今天天气很好，我们一起去公园散步吧。` |
-| ❌ | `[en-US, zh-Hans], fast` | 0.02s | `(empty)` |
+| ✅ | `auto-detect` | 0.10s | `今天天气很好，我们一起去公园散步吧。` |
+| ❌ | `default (no languages set)` | 0.08s | `(empty)` |
+| ❌ | `[en-US, zh-Hans]` | 0.07s | `(empty)` |
+| ✅ | `[zh-Hans, en-US]` | 0.10s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `[zh-Hans]` | 0.09s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.09s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `auto-detect, CPU only` | 0.08s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `auto-detect, GPU only` | 0.08s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `auto-detect, Neural Engine only` | 0.09s | `今天天气很好，我们一起去公园散步吧。` |
+| ❌ | `[en-US, zh-Hans], fast` | 0.01s | `(empty)` |
 
 #### 今天天气很好，我们一起去公园散步吧。 (48pt)
 
 | | Configuration | Time | Result |
 |---|---|---|---|
-| ✅ | `auto-detect` | 0.16s | `今天天气很好，我们一起去公园散步吧。` |
-| ❌ | `default (no languages set)` | 0.15s | `(empty)` |
-| ❌ | `[en-US, zh-Hans]` | 0.15s | `(empty)` |
-| ✅ | `[zh-Hans, en-US]` | 0.21s | `今天天气很好，我们一起去公园散步吧。` |
-| ✅ | `[zh-Hans]` | 0.17s | `今天天气很好，我们一起去公园散步吧。` |
-| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.16s | `今天天气很好，我们一起去公园散步吧。` |
-| ✅ | `auto-detect, CPU only` | 0.15s | `今天天气很好，我们一起去公园散步吧。` |
-| ✅ | `auto-detect, GPU only` | 0.16s | `今天天气很好，我们一起去公园散步吧。` |
-| ✅ | `auto-detect, Neural Engine only` | 0.14s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `auto-detect` | 0.10s | `今天天气很好，我们一起去公园散步吧。` |
+| ❌ | `default (no languages set)` | 0.08s | `(empty)` |
+| ❌ | `[en-US, zh-Hans]` | 0.07s | `(empty)` |
+| ✅ | `[zh-Hans, en-US]` | 0.12s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `[zh-Hans]` | 0.11s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `auto-detect + [zh-Hans, en-US]` | 0.11s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `auto-detect, CPU only` | 0.10s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `auto-detect, GPU only` | 0.10s | `今天天气很好，我们一起去公园散步吧。` |
+| ✅ | `auto-detect, Neural Engine only` | 0.09s | `今天天气很好，我们一起去公园散步吧。` |
 | ❌ | `[en-US, zh-Hans], fast` | 0.01s | `(empty)` |
 
 ### Summary
